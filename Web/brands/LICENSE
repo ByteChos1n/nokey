@@ -1,0 +1,79 @@
+Service marks in this folder. tools/brand_icons.json records the source of every file.
+Trademarks and logos belong to their owners. They are used only to identify each service, imply no endorsement, and are not licensed to nokey or covered by nokey's code licence.
+
+1. lobe:* entries: @lobehub/icons-static-svg 1.107.0, MIT License (text below).
+2. si:* entries: simple-icons 15.22.0, CC0 1.0 Universal, https://github.com/simple-icons/simple-icons.
+3. "file" entries: each service's mark from the exact URL below (GitHub sources pinned to a commit), stored with a recorded sha256. Normalisation only: <style>, <use> and outer sizes removed; bitmaps converted to 8-bit RGBA PNG of at most 64 px.
+
+- abliteration.svg (abliteration): Abliteration. https://abliteration.ai/icon.svg
+- aiand.svg (aiand): ai&. https://raw.githubusercontent.com/anomalyco/models.dev/0e96173027ea4534f067fdd255c2e41c57ecc31c/providers/aiand/logo.svg
+- amap.png (amap): AutoNavi (高德地图). https://a.amap.com/pc/static/favicon.ico
+- apify.svg (apify): Apify. https://apify.com/icon0.svg
+- arkanecloud.svg (arkanecloud): ArkaneCloud. https://arkanecloud.com/wp-content/uploads/2026/06/favicon-arkanecloud-gris.svg
+- bifrost.png (bifrost): Maxim AI (Bifrost). https://raw.githubusercontent.com/maximhq/bifrost/0cc210ec7678fd81d6479506c73c66f140c2df8a/ui/public/bifrost-icon.webp
+- browserbase.svg (browserbase): Browserbase. https://www.browserbase.com/favicon.svg
+- charm-hyper.png (charm-hyper): Charm (Hyper). https://hyper.charm.land/app/assets/icon-192-BRwuutqA.png
+- coralbricks.svg (coralbricks, coralbricks-subscription): CoralBricks. https://www.coralbricks.ai/favicon.svg
+- coreweave.png (coreweave): CoreWeave. https://cdn.prod.website-files.com/62ba1fb86485b6d5029975c4/676dd39272d1e888a56c48ad_logo_coreweave_solo_256x256.png
+- factory-droid.svg (factory-droid): Factory. https://factory.com/favicon.svg
+- helmcode.svg (helmcode): Helmcode. https://helmcode.com/favicon.svg
+- keenable.png (keenable): Keenable. https://docs.keenable.ai/mintlify-assets/_mintlify/favicons/keenableai/QpVCFHEGFD26zclF/_generated/favicon/android-chrome-192x192.png
+- koboldcpp.png (koboldcpp): LostRuins (KoboldCpp). https://raw.githubusercontent.com/LostRuins/koboldcpp/bc74893ef2ea394273bdc0a43bb4368a85d13151/niko.ico
+- litellm.svg (litellm): BerriAI (LiteLLM). https://docs.litellm.ai/img/brand/litellm-favicon.svg
+- llama-cpp.svg (llama-cpp): ggml-org (llama.cpp). https://raw.githubusercontent.com/ggml-org/llama-brand/b2f89a9a4b3ff4c05a82365627c97af62d69a75b/logo/svg/app/web/favicon.svg
+- localai.svg (localai): LocalAI. https://localai.io/img/brand/favicon.svg
+- mistral-rs.png (mistral-rs): Eric Buehler (mistral.rs). https://raw.githubusercontent.com/EricLBuehler/mistral.rs/3de766de0d2742f8362eef532d76f2be354bf9aa/docs/public/apple-touch-icon.png
+- mlx-lm.svg (mlx-lm): Apple ml-explore (MLX). https://raw.githubusercontent.com/ml-explore/mlx/e3bfb83227c593f289824ee011d1e13e1f44ceb7/docs/logo/mlx_logo_dark.svg
+- modular.svg (modular): Modular. https://cdn.prod.website-files.com/68c9c3107effc2ea46e1a81f/68c9c3107effc2ea46e1a9b2_favicon.svg
+- nace.svg (nace): Nace. https://console.nace.ai/icon.svg
+- nanogpt.png (nanogpt): NanoGPT. https://nano-gpt.com/favicon/apple-touch-icon.png
+- neon.svg (neon): Neon. https://raw.githubusercontent.com/pheralb/svgl/69f2cee92685f6e933ac7b1d9c9ba81c56568ca2/static/library/neon.svg
+- omp.svg (local, web): oh-my-pi (OMP). https://omp.sh/favicon.svg
+- otari.svg (otari): Mozilla.ai (Otari). https://raw.githubusercontent.com/mozilla-ai/otari/228e468a21bb6e4ba1afa6aa314dacb1ca308dbe/web/public/favicon.svg
+- parallel.svg (parallel): Parallel Web Systems. https://parallel.ai/icon.svg
+- pinecone.png (pinecone): Pinecone. https://docs.pinecone.io/mintlify-assets/_mintlify/favicons/pinecone/JqxxUxUkDTnX7oN2/_generated/favicon/android-chrome-192x192.png
+- refuseless.svg (refuseless): Refuseless. https://raw.githubusercontent.com/anomalyco/models.dev/0e96173027ea4534f067fdd255c2e41c57ecc31c/providers/refuseless/logo.svg
+- serpapi.svg (serpapi): SerpApi. https://serpapi.com/favicon.svg
+- sglang.png (sglang): SGLang Team. https://raw.githubusercontent.com/sgl-project/sglang/07dc270445bbab3e4ebe514476ad28f4eee50cfb/assets/logo_square.png
+- singularityapi.png (singularityapi-dev, singularityapi-tech): SingularityAPI. https://www.singularityapi.dev/_next/static/media/singularity-icon.2p-jjpr3hcdn3.png (home-page mark, the same mark as the favicons of https://www.singularityapi.dev/favicon.ico and https://www.singularityapi.tech/favicon.ico)
+- sofya.svg (sofya): Sofya. https://sofya.co/static/favicon.svg
+- stencil.svg (stencil): Stencil. https://stencil.so/favicon.svg
+- synthetic.svg (synthetic): Synthetic. https://synthetic.new/favicon.svg
+- tabbyapi.png (tabbyapi): The Royal Lab (TabbyAPI maintainer). https://avatars.githubusercontent.com/u/150418042?s=200&v=4
+- tinyfish.png (tinyfish): TinyFish. https://www.tinyfish.ai/favicon-for-app/icon1.png
+- umans.svg (umans): Umans AI. https://raw.githubusercontent.com/anomalyco/models.dev/0e96173027ea4534f067fdd255c2e41c57ecc31c/providers/umans-ai-coding-plan/logo.svg
+- verda.svg (verda): Verda. https://verda.com/favicon.svg?v=20251113
+- yolo-auto.png (yolo-auto): Yolo-Auto. https://yolo-auto.com/assets/yolo-auto-favicon-128.png
+
+Notices for files taken from open-source repositories and collections:
+- sglang.png: "SGLang logo" by SGLang Team, https://github.com/sgl-project/sglang/blob/07dc270445bbab3e4ebe514476ad28f4eee50cfb/assets/logo_square.png, licensed CC BY-NC-ND 4.0 (https://creativecommons.org/licenses/by-nc-nd/4.0/) as stated in https://github.com/sgl-project/sglang/issues/10698, separately from SGLang's code licence. Only proportionally downscaled from 797 px to 64 px for display; not otherwise modified.
+- llama-cpp.svg: ggml-org/llama-brand, logo assets under CC BY-NC 4.0, redistributed to identify llama.cpp under the permission in https://github.com/ggml-org/llama-brand/blob/b2f89a9a4b3ff4c05a82365627c97af62d69a75b/BRAND-USAGE.md
+- mlx-lm.svg: ml-explore/mlx, MIT License, Copyright © 2023 Apple Inc.
+- mistral-rs.png: EricLBuehler/mistral.rs, MIT License, Copyright (c) 2024 Eric Buehler.
+- aiand.svg, refuseless.svg, umans.svg: anomalyco/models.dev, MIT License, Copyright (c) 2025 models.dev.
+- neon.svg: pheralb/svgl, MIT License, Copyright (c) 2022 Pablo Hdez.
+- otari.svg (mozilla-ai/otari) and bifrost.png (maximhq/bifrost): from repositories under the Apache License 2.0, full text in LICENSE-Apache-2.0 (also embedded in the built page).
+- koboldcpp.png: LostRuins/koboldcpp, a repository under the GNU AGPL 3.0, full text in LICENSE-AGPL-3.0 (also embedded in the built page).
+The MIT License text below applies to each MIT entry above with its own copyright line.
+
+MIT License
+
+Copyright (c) 2023 LobeHub
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

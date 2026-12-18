@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <title>nokey</title>
+  <rect width="128" height="128" rx="30" fill="#24252d"/>
+  <path fill="#f7f6f2" d="M23 96V34a5 5 0 0 1 5-5h16a5 5 0 0 1 5 5v3.6C55.4 31.3 63.6 28 73.6 28 92.3 28 105 40.6 105 61.4V96a4 4 0 0 1-4 4H77a4 4 0 0 1-4-4V77.9a16.5 16.5 0 1 0-18 0V96a4 4 0 0 1-4 4H27a4 4 0 0 1-4-4Z"/>
+  <rect x="58" y="81" width="12" height="11" rx="3.5" fill="#aba6ff"/>
+  <rect x="59" y="96.5" width="10" height="9.5" rx="3.2" fill="#7672c4"/>
+</svg>

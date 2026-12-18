@@ -1,0 +1,16 @@
+.build/
+.swiftpm/
+dist/
+.DS_Store
+*.xcuserstate
+*.xcuserdatad/
+*.vault
+*.key
+*.pem
+*.p12
+*.mobileprovision
+.env*
+*.log
+__pycache__/
+node_modules/
+touchid.v1

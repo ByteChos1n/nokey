@@ -1,0 +1,446 @@
+{
+  "_comment": "Catalog id -> mark. \"lobe:<name>\": @lobehub/icons-static-svg@1.107.0 (MIT). \"si:<slug>\": simple-icons@15.22.0 (CC0). {\"icon\": name}: a semantic Lucide icon from Web/icons (ISC). {\"file\": ...}: an official mark committed in Web/brands, checked against sha256 and never rewritten; source is the exact URL it came from (GitHub sources pinned to a commit). Every catalog id must be listed: the build fails instead of drawing a lettermark.",
+  "abliteration": {
+    "file": "abliteration.svg",
+    "sha256": "b020dd7eaa653e8c9a6a466aecddbb73611581daf88538bc9a6e14088fc3e4ca",
+    "source": "https://abliteration.ai/icon.svg",
+    "owner": "Abliteration",
+    "terms": "official site icon"
+  },
+  "aiand": {
+    "file": "aiand.svg",
+    "sha256": "a516d5ebc194f286ef62426b68d27937b482ff4995bbb2d9e5b7985820a72d04",
+    "source": "https://raw.githubusercontent.com/anomalyco/models.dev/0e96173027ea4534f067fdd255c2e41c57ecc31c/providers/aiand/logo.svg",
+    "owner": "ai&",
+    "terms": "provider logo from models.dev (MIT repository)"
+  },
+  "aimlapi": "lobe:aimlapi",
+  "alibaba-coding-plan": "lobe:qwen-color",
+  "alibaba-token-plan": "lobe:qwen-color",
+  "aliyun": "lobe:alibabacloud-color",
+  "amap": {
+    "file": "amap.png",
+    "sha256": "6100335113b83988e28bb4e6d7f42da05b52d8564f8c3c929c01723631ff6937",
+    "source": "https://a.amap.com/pc/static/favicon.ico",
+    "owner": "AutoNavi (高德地图)",
+    "terms": "official site icon",
+    "changes": "converted to an 8-bit RGBA PNG of at most 64 px, metadata stripped"
+  },
+  "anthropic": "lobe:claude-color",
+  "antigravity-cli": "lobe:antigravity-color",
+  "apify": {
+    "file": "apify.svg",
+    "sha256": "54cffa0e3fd5d2872f69c6c5e9357a55033e2ef225ab589d8d64c4d9b26263b8",
+    "source": "https://apify.com/icon0.svg",
+    "owner": "Apify",
+    "terms": "official site icon"
+  },
+  "apple": "lobe:apple",
+  "ark": "lobe:doubao-color",
+  "arkanecloud": {
+    "file": "arkanecloud.svg",
+    "sha256": "57b040cf3f52b361d515865863270991f22f5f742457348f8bfff03ba0277302",
+    "source": "https://arkanecloud.com/wp-content/uploads/2026/06/favicon-arkanecloud-gris.svg",
+    "owner": "ArkaneCloud",
+    "terms": "official site icon"
+  },
+  "assemblyai": "lobe:assemblyai-color",
+  "aws": "lobe:aws-color",
+  "azure-openai": "lobe:azure-color",
+  "baseten": "lobe:baseten",
+  "bedrock": "lobe:bedrock-color",
+  "bedrock-mantle": "lobe:bedrock-color",
+  "bifrost": {
+    "file": "bifrost.png",
+    "sha256": "a7eb779843a77293bbd5a24c8906cd7b7fe16400f9220bdae8be8b08fd350ebc",
+    "source": "https://raw.githubusercontent.com/maximhq/bifrost/0cc210ec7678fd81d6479506c73c66f140c2df8a/ui/public/bifrost-icon.webp",
+    "owner": "Maxim AI (Bifrost)",
+    "terms": "official repository asset; repository licensed Apache-2.0",
+    "changes": "converted to an 8-bit RGBA PNG of at most 64 px, metadata stripped"
+  },
+  "brave": "lobe:brave-color",
+  "browserbase": {
+    "file": "browserbase.svg",
+    "sha256": "60ee3b1f0796d5df16557d5cfe98be8c13f09eb6119860568fadcafc1c82af93",
+    "source": "https://www.browserbase.com/favicon.svg",
+    "owner": "Browserbase",
+    "terms": "official site icon"
+  },
+  "cerebras": "lobe:cerebras-color",
+  "charm-hyper": {
+    "file": "charm-hyper.png",
+    "sha256": "109400d1b4c5cd4041b839bd83f0704cec4d425016e4417edf68ba3a6277dbdf",
+    "source": "https://hyper.charm.land/app/assets/icon-192-BRwuutqA.png",
+    "owner": "Charm (Hyper)",
+    "terms": "official site icon",
+    "changes": "converted to an 8-bit RGBA PNG of at most 64 px, metadata stripped"
+  },
+  "chutes": "lobe:chutes",
+  "cline-pass": "lobe:cline",
+  "cloudflare": "lobe:cloudflare-color",
+  "cloudflare-ai-gateway": "lobe:cloudflare-color",
+  "cloudflare-workers-ai": "lobe:workersai-color",
+  "cohere": "lobe:cohere-color",
+  "commandcode": "lobe:commandcode",
+  "coralbricks": {
+    "file": "coralbricks.svg",
+    "sha256": "2aa1e039c76815c9bac7d96e7fb8bbe7f6cc2bf5b8b531421eff9b6c8eca95cb",
+    "source": "https://www.coralbricks.ai/favicon.svg",
+    "owner": "CoralBricks",
+    "terms": "official site icon"
+  },
+  "coralbricks-subscription": {
+    "file": "coralbricks.svg",
+    "sha256": "2aa1e039c76815c9bac7d96e7fb8bbe7f6cc2bf5b8b531421eff9b6c8eca95cb",
+    "source": "https://www.coralbricks.ai/favicon.svg",
+    "owner": "CoralBricks",
+    "terms": "official site icon"
+  },
+  "coreweave": {
+    "file": "coreweave.png",
+    "sha256": "2f6de47d02a0989f06627a88c6679b03a746d2ecaa414fbe381ea852f3940762",
+    "source": "https://cdn.prod.website-files.com/62ba1fb86485b6d5029975c4/676dd39272d1e888a56c48ad_logo_coreweave_solo_256x256.png",
+    "owner": "CoreWeave",
+    "terms": "official site icon",
+    "changes": "converted to an 8-bit RGBA PNG of at most 64 px, metadata stripped"
+  },
+  "cursor": "lobe:cursor",
+  "dashscope": "lobe:bailian-color",
+  "dashscope-intl": "lobe:alibabacloud-color",
+  "deepgram": "si:deepgram",
+  "deepinfra": "lobe:deepinfra-color",
+  "deepseek": "lobe:deepseek-color",
+  "devin": "lobe:devin-color",
+  "digitalocean": "si:digitalocean",
+  "dynamo": "lobe:nvidia-color",
+  "elevenlabs": "lobe:elevenlabs",
+  "exa": "lobe:exa-color",
+  "factory-droid": {
+    "file": "factory-droid.svg",
+    "sha256": "2d3cf6cb0f7e1eb98e0199603e4c140cf2c6d58feef50e90bd955a2420d5befd",
+    "source": "https://factory.com/favicon.svg",
+    "owner": "Factory",
+    "terms": "official site icon",
+    "changes": "outer size replaced by viewBox; no-op <style> removed"
+  },
+  "fal": "lobe:fal-color",
+  "figma": "lobe:figma-color",
+  "firecrawl": "lobe:firecrawl-color",
+  "firepass": "lobe:fireworks-color",
+  "fireworks": "lobe:fireworks-color",
+  "gemini": "lobe:gemini-color",
+  "github": "si:github",
+  "github-copilot": "lobe:githubcopilot",
+  "gitlab": "si:gitlab",
+  "gitlab-duo": "si:gitlab",
+  "gmi-cloud": "lobe:gmicloud",
+  "google-ai-ultra": "lobe:gemini-color",
+  "google-vertex": "lobe:vertexai-color",
+  "groq": "lobe:groq",
+  "helmcode": {
+    "file": "helmcode.svg",
+    "sha256": "0f9934088a2811c89d117ba4ac14f833e291095088aec90d1a700c0194adc62c",
+    "source": "https://helmcode.com/favicon.svg",
+    "owner": "Helmcode",
+    "terms": "official site icon"
+  },
+  "huggingface": "lobe:huggingface-color",
+  "hunyuan": "lobe:hunyuan-color",
+  "inception": "lobe:inception",
+  "jina": "lobe:jina",
+  "kagi": "lobe:kagi",
+  "keenable": {
+    "file": "keenable.png",
+    "sha256": "bad91a8ef5c0bf21f97d4f92193b53fe17f40d64d69266793f514ac12847190e",
+    "source": "https://docs.keenable.ai/mintlify-assets/_mintlify/favicons/keenableai/QpVCFHEGFD26zclF/_generated/favicon/android-chrome-192x192.png",
+    "owner": "Keenable",
+    "terms": "official site icon",
+    "changes": "192 x 192 official docs icon proportionally downscaled to 64 x 64 with macOS sips (CoreGraphics), shape, colours and margins unchanged; saved as an 8-bit RGBA PNG, metadata stripped"
+  },
+  "kilo": "lobe:kilocode",
+  "kimi-code": "lobe:kimi-color",
+  "kimi-code-global": "lobe:kimi-color",
+  "kiro": "lobe:kiro-color",
+  "koboldcpp": {
+    "file": "koboldcpp.png",
+    "sha256": "223d35aa7429585772c9c18d75d80e9e6b3ee487f86e9c026345a4f705ffd82b",
+    "source": "https://raw.githubusercontent.com/LostRuins/koboldcpp/bc74893ef2ea394273bdc0a43bb4368a85d13151/niko.ico",
+    "owner": "LostRuins (KoboldCpp)",
+    "terms": "official repository icon; repository licensed AGPL-3.0",
+    "changes": "converted to an 8-bit RGBA PNG of at most 64 px, metadata stripped"
+  },
+  "liquid": "lobe:liquid",
+  "litellm": {
+    "file": "litellm.svg",
+    "sha256": "68f7e10d876b7a0a58d1c4aaef7ada62c9d6040180d9df55c7759381bf0e66cf",
+    "source": "https://docs.litellm.ai/img/brand/litellm-favicon.svg",
+    "owner": "BerriAI (LiteLLM)",
+    "terms": "official site icon",
+    "changes": "<style> class replaced by its light fill #0117be; trailing spaces removed from one line (whitespace only, drawing unchanged)"
+  },
+  "llama-cpp": {
+    "file": "llama-cpp.svg",
+    "sha256": "d1e9160d05f59e7b1413df9555a529247b6cfa2c89c260c422023c1b39df47e6",
+    "source": "https://raw.githubusercontent.com/ggml-org/llama-brand/b2f89a9a4b3ff4c05a82365627c97af62d69a75b/logo/svg/app/web/favicon.svg",
+    "owner": "ggml-org (llama.cpp)",
+    "terms": "official llama.cpp brand repository (ggml-org/llama-brand)"
+  },
+  "lm-studio": "lobe:lmstudio",
+  "lmdeploy": "lobe:internlm-color",
+  "local": {
+    "file": "omp.svg",
+    "sha256": "d66cd359fe20f0fe8768082dfa741ee85fadd1d28145b5d2cf9d2243625265e9",
+    "source": "https://omp.sh/favicon.svg",
+    "owner": "oh-my-pi (OMP)",
+    "terms": "official site icon"
+  },
+  "localai": {
+    "file": "localai.svg",
+    "sha256": "d202c9a253d2fa124323876a6747dc9d1cf310bd89381341d9fe27c9cab96e6c",
+    "source": "https://localai.io/img/brand/favicon.svg",
+    "owner": "LocalAI",
+    "terms": "official site icon"
+  },
+  "meta": "lobe:meta-color",
+  "minimax": "lobe:minimax-color",
+  "minimax-cn": "lobe:minimax-color",
+  "minimax-code": "lobe:minimax-color",
+  "minimax-code-cn": "lobe:minimax-color",
+  "mistral": "lobe:mistral-color",
+  "mistral-rs": {
+    "file": "mistral-rs.png",
+    "sha256": "7d9bf98846878fb204014cea29aa4fa98c48fc604d4bb228a863968deddfdcd8",
+    "source": "https://raw.githubusercontent.com/EricLBuehler/mistral.rs/3de766de0d2742f8362eef532d76f2be354bf9aa/docs/public/apple-touch-icon.png",
+    "owner": "Eric Buehler (mistral.rs)",
+    "terms": "official repository asset; repository licensed MIT",
+    "changes": "converted to an 8-bit RGBA PNG of at most 64 px, metadata stripped"
+  },
+  "mlx-lm": {
+    "file": "mlx-lm.svg",
+    "sha256": "7bef5b400e8db4dcac0c63bfcc76638b8658f864e1648cd71b5506ee80c8bb87",
+    "source": "https://raw.githubusercontent.com/ml-explore/mlx/e3bfb83227c593f289824ee011d1e13e1f44ceb7/docs/logo/mlx_logo_dark.svg",
+    "owner": "Apple ml-explore (MLX)",
+    "terms": "official MLX logo from the ml-explore/mlx repository (MIT); MLX LM ships no separate mark",
+    "changes": "official dark-background version; <use> glyphs expanded to paths, rgb() colours as hex, outer margin trimmed",
+    "tile": "dark"
+  },
+  "modal": "si:modal",
+  "modular": {
+    "file": "modular.svg",
+    "sha256": "c7f4d901209af36faffd71abef7f2879fa440646486c89bf529ef1bdca4459f2",
+    "source": "https://cdn.prod.website-files.com/68c9c3107effc2ea46e1a81f/68c9c3107effc2ea46e1a9b2_favicon.svg",
+    "owner": "Modular",
+    "terms": "official site icon"
+  },
+  "moonshot": "lobe:kimi-color",
+  "moonshot-cn": "lobe:kimi-color",
+  "muse-code": "lobe:muse-color",
+  "nace": {
+    "file": "nace.svg",
+    "sha256": "5e924e5f0f4fa94d2b9c095bd00d69c7ea5eb83e173df5007fdd96c005366092",
+    "source": "https://console.nace.ai/icon.svg",
+    "owner": "Nace",
+    "terms": "official site icon",
+    "changes": "<style> classes replaced by their light-scheme fills"
+  },
+  "nanogpt": {
+    "file": "nanogpt.png",
+    "sha256": "9b717a4b2a3b9aa3be69e9861384b04052e961223324a97f48ae8a68673971eb",
+    "source": "https://nano-gpt.com/favicon/apple-touch-icon.png",
+    "owner": "NanoGPT",
+    "terms": "official site icon",
+    "changes": "converted to an 8-bit RGBA PNG of at most 64 px, metadata stripped"
+  },
+  "neon": {
+    "file": "neon.svg",
+    "sha256": "cb894f982092c82d33ff2aec11fda2ee9eda5b4281bb73ae7715ae964ea8644c",
+    "source": "https://raw.githubusercontent.com/pheralb/svgl/69f2cee92685f6e933ac7b1d9c9ba81c56568ca2/static/library/neon.svg",
+    "owner": "Neon",
+    "terms": "logo from the svgl collection (MIT repository)"
+  },
+  "netlify": "si:netlify",
+  "notion": "si:notion",
+  "novita": "lobe:novita-color",
+  "npm": "si:npm",
+  "nvidia": "lobe:nvidia-color",
+  "ollama": "lobe:ollama",
+  "ollama-cloud": "lobe:ollama",
+  "openai": "lobe:openai",
+  "openai-codex": "lobe:codex-color",
+  "opencode-go": "lobe:opencode",
+  "opencode-zen": "lobe:opencode",
+  "openrouter": "lobe:openrouter",
+  "otari": {
+    "file": "otari.svg",
+    "sha256": "19f67b53a4bc1839b91d7511517582950ff796f6b494e3741ae02356125a2d02",
+    "source": "https://raw.githubusercontent.com/mozilla-ai/otari/228e468a21bb6e4ba1afa6aa314dacb1ca308dbe/web/public/favicon.svg",
+    "owner": "Mozilla.ai (Otari)",
+    "terms": "official repository asset; repository licensed Apache-2.0",
+    "changes": "trailing spaces removed from one line (whitespace only, drawing unchanged)"
+  },
+  "parallel": {
+    "file": "parallel.svg",
+    "sha256": "f6998f43e4ce125bcd9b546ab8d0c6ef81d93a3f7f2b0588cab8d33b2f2b58a8",
+    "source": "https://parallel.ai/icon.svg",
+    "owner": "Parallel Web Systems",
+    "terms": "official site icon"
+  },
+  "perplexity": "lobe:perplexity-color",
+  "pinecone": {
+    "file": "pinecone.png",
+    "sha256": "b8ffecd0854a89b3076f9fb655c119253a088591156a36867c5bcd126eefcebb",
+    "source": "https://docs.pinecone.io/mintlify-assets/_mintlify/favicons/pinecone/JqxxUxUkDTnX7oN2/_generated/favicon/android-chrome-192x192.png",
+    "owner": "Pinecone",
+    "terms": "official site icon",
+    "changes": "converted to an 8-bit RGBA PNG of at most 64 px, metadata stripped"
+  },
+  "qianfan": "lobe:wenxin-color",
+  "qwen-portal": "lobe:qwen-color",
+  "refuseless": {
+    "file": "refuseless.svg",
+    "sha256": "7c726b94113019e4af9c411372f1c4d9f399128df803ade65a0fc9e0a53be2c7",
+    "source": "https://raw.githubusercontent.com/anomalyco/models.dev/0e96173027ea4534f067fdd255c2e41c57ecc31c/providers/refuseless/logo.svg",
+    "owner": "Refuseless",
+    "terms": "provider logo from models.dev (MIT repository)"
+  },
+  "replicate": "lobe:replicate",
+  "resend": "si:resend",
+  "sakana": "lobe:sakana-color",
+  "sambanova": "lobe:sambanova-color",
+  "scaleway": "si:scaleway",
+  "sendgrid": "si:sendgrid",
+  "sentry": "si:sentry",
+  "serpapi": {
+    "file": "serpapi.svg",
+    "sha256": "253313a8e85df068ac640a31b54e38f98e8d41a9e6b8a50bd17d63bf44e2881f",
+    "source": "https://serpapi.com/favicon.svg",
+    "owner": "SerpApi",
+    "terms": "official site icon"
+  },
+  "sglang": {
+    "file": "sglang.png",
+    "sha256": "49e2630b79d28f879f3f9164d0af24e31969986f34f2a1d4dbefbdb814a7ee46",
+    "source": "https://raw.githubusercontent.com/sgl-project/sglang/07dc270445bbab3e4ebe514476ad28f4eee50cfb/assets/logo_square.png",
+    "owner": "SGLang Team",
+    "terms": "logo licensed separately from the code under CC BY-NC-ND 4.0, https://creativecommons.org/licenses/by-nc-nd/4.0/, as stated by the maintainers in https://github.com/sgl-project/sglang/issues/10698; artwork: https://github.com/sgl-project/sglang/blob/07dc270445bbab3e4ebe514476ad28f4eee50cfb/assets/logo_square.png",
+    "changes": "797 x 797 original proportionally downscaled to 64 x 64 with macOS sips (CoreGraphics), shape, colours and margins unchanged; saved as an 8-bit RGBA PNG, metadata stripped; full original margins and shadow kept, no other change"
+  },
+  "siliconflow": "lobe:siliconcloud-color",
+  "siliconflow-intl": "lobe:siliconcloud-color",
+  "singularityapi-dev": {
+    "file": "singularityapi.png",
+    "sha256": "68483ae0f74fdf9c6383945cb98d8fad142abd8a2a16d6310bf313b8612b9c27",
+    "source": "https://www.singularityapi.dev/_next/static/media/singularity-icon.2p-jjpr3hcdn3.png",
+    "owner": "SingularityAPI",
+    "terms": "official site icon",
+    "changes": "759 x 759 home-page mark proportionally downscaled to 64 x 64 with macOS sips (CoreGraphics), shape, colours and margins unchanged; saved as an 8-bit RGBA PNG, metadata stripped; same mark as the site favicon https://www.singularityapi.dev/favicon.ico, checked against it"
+  },
+  "singularityapi-tech": {
+    "file": "singularityapi.png",
+    "sha256": "68483ae0f74fdf9c6383945cb98d8fad142abd8a2a16d6310bf313b8612b9c27",
+    "source": "https://www.singularityapi.dev/_next/static/media/singularity-icon.2p-jjpr3hcdn3.png",
+    "owner": "SingularityAPI",
+    "terms": "official site icon",
+    "changes": "759 x 759 home-page mark proportionally downscaled to 64 x 64 with macOS sips (CoreGraphics), shape, colours and margins unchanged; saved as an 8-bit RGBA PNG, metadata stripped; same mark as the site favicon https://www.singularityapi.tech/favicon.ico, checked against it"
+  },
+  "slack": "si:slack",
+  "snowflake": "lobe:snowflake-color",
+  "sofya": {
+    "file": "sofya.svg",
+    "sha256": "2e26605dfb083de8bb1bb926650318b01748e7b3d4581b963ad35c23b23dc60c",
+    "source": "https://sofya.co/static/favicon.svg",
+    "owner": "Sofya",
+    "terms": "official site icon",
+    "changes": "<style> and the dark-scheme-only outline removed"
+  },
+  "ssh": {
+    "icon": "server",
+    "source": "lucide-static@0.468.0 server.svg (ISC), the same icon the app shows for SSH"
+  },
+  "stability": "lobe:stability-color",
+  "stencil": {
+    "file": "stencil.svg",
+    "sha256": "a674fe661832672e8595c0323e6330d400a77e255addd67950f56d8682c0fc40",
+    "source": "https://stencil.so/favicon.svg",
+    "owner": "Stencil",
+    "terms": "official site icon"
+  },
+  "stepfun": "lobe:stepfun-color",
+  "stepfun-cn": "lobe:stepfun-color",
+  "supabase": "si:supabase",
+  "synthetic": {
+    "file": "synthetic.svg",
+    "sha256": "c52b835c2b002fd794f49e5d45293444771e5708cd492ca87f22096f828e719d",
+    "source": "https://synthetic.new/favicon.svg",
+    "owner": "Synthetic",
+    "terms": "official site icon",
+    "changes": "outer size replaced by viewBox"
+  },
+  "tabbyapi": {
+    "file": "tabbyapi.png",
+    "sha256": "b68bda2131791fc789f5c2779be4175f0796a5349593ca51aca83b739c381749",
+    "source": "https://avatars.githubusercontent.com/u/150418042?s=200&v=4",
+    "owner": "The Royal Lab (TabbyAPI maintainer)",
+    "terms": "GitHub organisation avatar of The Royal Lab, which maintains TabbyAPI; tabbyapi.com is unaffiliated and not used",
+    "changes": "converted to an 8-bit RGBA PNG of at most 64 px, metadata stripped"
+  },
+  "tavily": "lobe:tavily-color",
+  "tencentcloud": "lobe:tencentcloud-color",
+  "tensorrt-llm": "lobe:nvidia-color",
+  "tinyfish": {
+    "file": "tinyfish.png",
+    "sha256": "1cab803f7c5ea1059b2f4b4a615040b7b32aa06dd5c4f8b79239ac3cc84bcf30",
+    "source": "https://www.tinyfish.ai/favicon-for-app/icon1.png",
+    "owner": "TinyFish",
+    "terms": "official site icon",
+    "changes": "converted to an 8-bit RGBA PNG of at most 64 px, metadata stripped"
+  },
+  "together": "lobe:together-color",
+  "typesafe": "lobe:typesafeai",
+  "umans": {
+    "file": "umans.svg",
+    "sha256": "ebf5fe44f6f761cb14678c90a660bfc0760e89d9fb453eb9f0127c74985ac69f",
+    "source": "https://raw.githubusercontent.com/anomalyco/models.dev/0e96173027ea4534f067fdd255c2e41c57ecc31c/providers/umans-ai-coding-plan/logo.svg",
+    "owner": "Umans AI",
+    "terms": "provider logo from models.dev (MIT repository)",
+    "changes": "trailing spaces removed from one line (whitespace only, drawing unchanged)"
+  },
+  "venice": "lobe:venice-color",
+  "vercel": "si:vercel",
+  "vercel-ai-gateway": "lobe:vercel",
+  "verda": {
+    "file": "verda.svg",
+    "sha256": "c6c26bf09bfedfe85be78ac36e3be2e7edef34b40921908441adb8497979578b",
+    "source": "https://verda.com/favicon.svg?v=20251113",
+    "owner": "Verda",
+    "terms": "official site icon"
+  },
+  "vllm": "lobe:vllm-color",
+  "wafer-serverless": "lobe:wafer",
+  "web": {
+    "file": "omp.svg",
+    "sha256": "d66cd359fe20f0fe8768082dfa741ee85fadd1d28145b5d2cf9d2243625265e9",
+    "source": "https://omp.sh/favicon.svg",
+    "owner": "oh-my-pi (OMP)",
+    "terms": "official site icon"
+  },
+  "xai": "lobe:xai",
+  "xai-oauth": "lobe:grok",
+  "xiaomi": "lobe:xiaomimimo",
+  "xiaomi-token-plan-ams": "lobe:xiaomimimo",
+  "xiaomi-token-plan-cn": "lobe:xiaomimimo",
+  "xiaomi-token-plan-sgp": "lobe:xiaomimimo",
+  "xinference": "lobe:xinference-color",
+  "yolo-auto": {
+    "file": "yolo-auto.png",
+    "sha256": "871bf29d99132bd3faf3b2dbde04cf09990af27a9b25d000627979c8feec25b5",
+    "source": "https://yolo-auto.com/assets/yolo-auto-favicon-128.png",
+    "owner": "Yolo-Auto",
+    "terms": "official site icon",
+    "changes": "converted to an 8-bit RGBA PNG of at most 64 px, metadata stripped"
+  },
+  "zai": "lobe:zai",
+  "zenmux": "lobe:zenmux",
+  "zhipu": "lobe:zhipu-color",
+  "zhipu-coding-plan": "lobe:zhipu-color"
+}
